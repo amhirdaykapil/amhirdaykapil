@@ -1,6 +1,6 @@
 # Hi, I'm Hirday Kapil 👋
 
-I'm a **Full-Stack Developer, AI/ML Engineer, and GenAI enthusiast** pursuing B.Tech in Computer Science with a specialization in Artificial Intelligence & Machine Learning at COER University, India.
+I'm a **AI/ML Engineer, and GenAI enthusiast** pursuing B.Tech in Computer Science with a specialization in Artificial Intelligence & Machine Learning at COER University, India.
 
 I'm passionate about building intelligent applications, scalable software systems, and AI-powered products. My interests lie at the intersection of **machine learning, Generative AI, Agentic Systems, and software engineering**, turning ideas into practical real-world solutions.
 
