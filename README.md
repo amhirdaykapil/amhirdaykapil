@@ -1,8 +1,3 @@
-
-<p align="center">
-  <img src="YOUR_BANNER_URL" alt="Hirday Kapil - AI/ML & Software Engineering" />
-</p>
-
 # Hi, I'm Hirday Kapil 👋
 
 I'm a **Full-Stack Developer, AI/ML Engineer, and GenAI enthusiast** pursuing B.Tech in Computer Science with a specialization in Artificial Intelligence & Machine Learning at COER University, India.
